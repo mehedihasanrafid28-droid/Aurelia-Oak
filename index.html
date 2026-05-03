@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurelia & Oak — Curated Spaces • Timeless Living</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Lenis CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.0.45/dist/lenis.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Splash Screen -->
+  <div id="splash-screen" class="splash-screen">
+    <div class="splash-quote text-serif">
+      “Curated Spaces • Timeless Living”
+    </div>
+    <div class="splash-author text-sans">
+      Aurelia & Oak
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="logo">AURELIA & OAK</div>
+    <button class="nav-toggle">Menu</button>
+  </header>
+
+  <!-- Fullscreen Menu -->
+  <div class="menu-overlay">
+    <nav class="menu-nav">
+      <a href="#projects">Projects</a>
+      <a href="#about">Philosophy</a>
+      <a href="#journal">Journal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <!-- Hero Parallax -->
+  <section class="hero parallax">
+    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80');"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-content">
+      <h1 class="hero-title text-serif">Timeless<br>Living</h1>
+      <p class="text-sans text-uppercase">Curated Interior Spaces by Aurelia & Oak</p>
+    </div>
+    
+    <div class="hero-scroll text-sans">
+      Scroll for inspiration
+    </div>
+  </section>
+
+  <div class="hero-spacer"></div>
+
+  <!-- Main Content Area -->
+  <main class="main-content">
+    
+    <!-- Featured Section -->
+    <section id="projects" class="featured-section">
+      <h2 class="section-title text-serif">Recent Projects</h2>
+      <div class="featured-grid">
+        <div class="featured-card">
+          <img class="featured-card-img" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="Villa Renovation">
+          <h3 class="text-serif">The Aurelia Residence</h3>
+          <p class="text-sans text-uppercase">Architecture & Interior</p>
+        </div>
+        <div class="featured-card">
+          <img class="featured-card-img" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80" alt="Modern Kitchen">
+          <h3 class="text-serif">Oakwood Estate</h3>
+          <p class="text-sans text-uppercase">Interior Design</p>
+        </div>
+        <div class="featured-card">
+          <img class="featured-card-img" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=80" alt="Minimalist Living">
+          <h3 class="text-serif">Curated Penthouse</h3>
+          <p class="text-sans text-uppercase">Bespoke Furnishing</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horizontal Scroll Journal Section -->
+    <section id="journal" class="horizontal-scroll-section">
+      <div class="horizontal-scroll-container">
+        <div class="horizontal-cards-wrapper">
+          
+          <div class="journal-card">
+            <div class="journal-card-bg" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="journal-card-content reveal-text">
+              <p class="text-sans text-uppercase">Editorial</p>
+              <h2 class="text-serif" style="font-size: clamp(2rem, 5vw, 5rem);">The Art of Light</h2>
+              <p class="text-sans">Harnessing natural illumination for timeless spaces.</p>
+            </div>
+          </div>
+          
+          <div class="journal-card">
+            <div class="journal-card-bg" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="journal-card-content reveal-text">
+              <p class="text-sans text-uppercase">Materiality</p>
+              <h2 class="text-serif" style="font-size: clamp(2rem, 5vw, 5rem);">Raw & Refined</h2>
+              <p class="text-sans">Balancing textures for a sensory experience.</p>
+            </div>
+          </div>
+          
+          <div class="journal-card">
+            <div class="journal-card-bg" style="background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="journal-card-content reveal-text">
+              <p class="text-sans text-uppercase">Philosophy</p>
+              <h2 class="text-serif" style="font-size: clamp(2rem, 5vw, 5rem);">Enduring Design</h2>
+              <p class="text-sans">Creating environments that transcend passing trends.</p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials / Previous Work Section -->
+    <section id="testimonials" class="testimonials-section">
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <img class="testimonial-img" src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1000&q=80" alt="Interior 1">
+          <div class="testimonial-overlay">
+            <blockquote class="text-serif">"Aurelia & Oak completely transformed our living space into a sanctuary of elegance. Their commitment to detail is unmatched."</blockquote>
+            <p class="text-sans text-uppercase testimonial-author">— The Hendersons</p>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <img class="testimonial-img" src="assets/Reading.jpg" alt="Reading Corner">
+          <div class="testimonial-overlay">
+            <blockquote class="text-serif">"Every design choice felt deliberate and deeply personal. They didn't just design a house, they crafted our home."</blockquote>
+            <p class="text-sans text-uppercase testimonial-author">— J. Carmichael</p>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <img class="testimonial-img" src="assets/living room.jpg" alt="White Living Room">
+          <div class="testimonial-overlay">
+            <blockquote class="text-serif">"The process was as flawless as the result. A true testament to visionary design and flawless execution."</blockquote>
+            <p class="text-sans text-uppercase testimonial-author">— E. Sterling</p>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <img class="testimonial-img" src="assets/Kitchen.jpg" alt="Green Kitchen">
+          <div class="testimonial-overlay">
+            <blockquote class="text-serif">"Timeless, breathtaking, and perfectly curated. Working with this team was an absolute masterclass in luxury living."</blockquote>
+            <p class="text-sans text-uppercase testimonial-author">— M. Dubois</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="footer-top">
+        <div class="footer-links-left">
+          <a href="#" class="text-serif">PINTEREST</a>
+          <a href="#" class="text-serif">INSTAGRAM</a>
+          <a href="#" class="text-serif">NEWSLETTER</a>
+        </div>
+        <div class="footer-links-right">
+          <a href="mailto:collab@aureliaoak.com" class="text-serif" style="font-size: clamp(1.5rem, 3vw, 2.5rem);">COLLAB@AURELIAOAK.COM</a>
+          <a href="#" class="text-sans footer-sub-link">SUBMIT YOUR PROJECT</a>
+        </div>
+      </div>
+      
+      <div class="footer-middle">
+        <div class="footer-pill">
+          <span class="text-sans" style="font-size: 0.7rem; margin-right: 8px;">BROUGHT TO YOU BY</span>
+          <strong class="text-serif" style="letter-spacing: 2px;">AURELIA STUDIO</strong>
+        </div>
+        <div class="footer-badge">
+          <svg viewBox="0 0 100 50" width="80" height="40">
+            <path d="M0,50 A50,50 0 0,1 100,50" fill="none" stroke="#2D3A30" stroke-width="4"/>
+            <circle cx="50" cy="35" r="10" fill="none" stroke="#2D3A30" stroke-width="3"/>
+            <line x1="50" y1="25" x2="50" y2="10" stroke="#2D3A30" stroke-width="3"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="footer-bottom-links text-sans">
+        <span>Copyright © 2026</span>
+        <span>All Rights Reserved</span>
+        <span>Aurelia Studio Ltd</span>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+
+    <div class="footer-huge-text">
+      <div class="footer-bg-parallax"></div>
+      <h1 class="text-serif footer-title-parallax">AURELIA & OAK</h1>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/lenis@1.0.45/dist/lenis.min.js"></script>
+  <script src="script.js"></script>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/1234567890" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="34" height="34" fill="currentColor">
+      <path d="M16.05 2.1C8.28 2.1 1.96 8.42 1.96 16.19c0 2.47.65 4.88 1.88 7.02L2.09 29.9l6.83-1.79c2.08 1.13 4.4 1.73 6.8 1.73h.01c7.76 0 14.09-6.32 14.09-14.09 0-3.76-1.46-7.3-4.12-9.96C23.03 3.14 19.67 2.1 16.05 2.1zm0 23.61c-2.09 0-4.14-.56-5.93-1.62l-.43-.25-4.41 1.16 1.18-4.3-.28-.44c-1.17-1.87-1.79-4.04-1.79-6.27 0-6.46 5.25-11.71 11.71-11.71 3.13 0 6.07 1.22 8.28 3.43s3.43 5.15 3.43 8.28c-.01 6.46-5.26 11.72-11.76 11.72zm6.42-8.77c-.35-.18-2.09-1.03-2.41-1.15-.32-.11-.56-.18-.79.18-.23.35-.91 1.15-1.12 1.38-.21.24-.41.26-.76.09-.35-.18-1.49-.55-2.84-1.75-1.05-.93-1.76-2.08-1.97-2.43-.21-.35-.02-.54.15-.72.16-.16.35-.41.53-.62.18-.21.24-.35.35-.59.11-.24.06-.44-.03-.62-.09-.18-.79-1.91-1.09-2.61-.28-.68-.58-.59-.79-.6-.2-.01-.44-.01-.68-.01-.24 0-.62.09-.94.44-.32.35-1.24 1.21-1.24 2.94 0 1.73 1.27 3.41 1.44 3.65.18.24 2.49 3.8 6.04 5.25 2.82 1.16 3.43.93 4.05.86.62-.07 2.09-.85 2.38-1.68.29-.82.29-1.53.21-1.68-.09-.15-.33-.24-.68-.41z"></path>
+    </svg>
+  </a>
+</body>
+</html>
